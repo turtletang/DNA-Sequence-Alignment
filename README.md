@@ -22,7 +22,7 @@ We analyze and compare their **theoretical complexity** and **empirical runtime*
 2. Run experiment:
 
    ```bash
-   python runtime.py
+   python test.py
    ```
 3. Test codes and visualisation are included in the final reports
 
